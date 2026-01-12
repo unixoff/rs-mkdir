@@ -14,7 +14,6 @@ fn help_works() {
 fn creates_directory() {
     let tmp = tempdir().unwrap();
     let dir = tmp.path().join("a");
-    // let mut cmd = cargo::cargo_bin_cmd!(pkg_name!());
 
     bin().arg(dir.to_str().unwrap()).assert().success();
 }
